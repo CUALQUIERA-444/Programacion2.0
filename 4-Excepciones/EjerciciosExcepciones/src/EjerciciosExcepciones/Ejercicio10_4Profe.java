@@ -24,7 +24,7 @@ public class Ejercicio10_4Profe {
 			System.out.println("Letra incorrecta");
 	}
 	catch (NumberFormatException e) {
-		System.out.println("Formato incorrecto, espera dígitos");
+		System.out.println("Formato incorrecto, espero dígitos");
 	}
 	catch (StringIndexOutOfBoundsException e) {
 		System.out.println("Formato incorrecto");
