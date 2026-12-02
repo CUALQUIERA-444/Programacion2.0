@@ -43,5 +43,6 @@ public class Ejercicio10_4 {
 				correcto = false;
 			}
 		} while (correcto == false);
+	System.out.println("El DNI es válido");
 	}
 }

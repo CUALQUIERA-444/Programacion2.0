@@ -1,5 +1,12 @@
 package EjerciciosAvanzadosExcepciones;
 
+import java.time.DateTimeException;
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
+import java.time.format.DateTimeParseException;
+import java.util.Random;
+import java.util.Scanner;
+
 public class Ejercicio11_3 {
 
 	public static void main(String[] args) {
@@ -11,5 +18,41 @@ ordenador responde si la fecha secreta es mayor o menor que la introducida. El j
 termina cuando se averigua la fecha. Los casos en los que el usuario no introduzca una
 fecha con un formato válido deben manejarse con excepciones.
  */
+	Scanner sc = new Scanner(System.in);
+	//Generador de fechas secretas
+	LocalDate fecha = null;
+	LocalDate fecha2 = null;
+	String fech_usuario;
+	DateTimeFormatter p = DateTimeFormatter.ofPattern("d/M/yyyy");
+	int dia;
+	int mes;
+	int año;
+	boolean valido;
+	Random r = new Random();
+	do {
+		valido = true;
+		dia = r.nextInt(31)+1;
+		mes = r.nextInt(12)+1;
+		año = r.nextInt(100)+2000;
+		try {
+			fecha = LocalDate.of(año, mes, dia);
+		}
+		catch (DateTimeException e) {
+			//System.out.println("No se pudo formar la fecha");
+			valido = false;
+		}
+	} while (!valido);
+	do {
+		System.out.println("Introduce la fecha");
+		valido = true;
+		fech_usuario = sc.nextLine();
+		try {
+			fecha2 = LocalDate.parse(fech_usuario, p);
+			
+		}
+		catch (DateTimeParseException e) {
+			valido = false;
+		}
+	} while (!valido || !fecha.isEqual(fecha2));
 	}
 }
