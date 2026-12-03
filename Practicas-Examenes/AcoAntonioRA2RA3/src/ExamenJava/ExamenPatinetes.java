@@ -130,7 +130,9 @@ public class ExamenPatinetes {
 			hora_valida = false;
 		}
 		} while (!hora_valida);
-	minutos = (int)ChronoUnit.MINUTES.between(LocalTime.now(),hora);
+	minutos = (int)ChronoUnit.MINUTES.between(LocalTime.of(10,00),hora);
+	System.out.println(minutos);
+	
 	precio_alquiler = calcularPrecioAlquiler(minutos,tipo);
 	System.out.println("Introduzca su carnet de socio");
 	carnet_socio = sc.nextLine();
