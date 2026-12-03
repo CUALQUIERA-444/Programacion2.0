@@ -29,6 +29,7 @@ Period no entiende de horas
 00:00 o 24:00? 
 Java usa el formato hasta 00:00 si intentas 24:00 salta excepció
 
+NOTA si usas el formato de 2 fechas e introduces tipo 98 te coge el 2098
  */
 	}
 }
