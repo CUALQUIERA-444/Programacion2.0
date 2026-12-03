@@ -42,17 +42,27 @@ fecha con un formato válido deben manejarse con excepciones.
 			valido = false;
 		}
 	} while (!valido);
+	System.out.println(fecha.format(p));
 	do {
 		System.out.println("Introduce la fecha");
 		valido = true;
 		fech_usuario = sc.nextLine();
 		try {
 			fecha2 = LocalDate.parse(fech_usuario, p);
-			
+			//Nota LocalDate puede comparar bien sin ningun problema fechas en distintos formatos pues internamente se comparan con el mismo formato ya que lo otro solo es usado para el parse
+			//O el format respectivamente al menos de lo que yo se utilizar
+			if(fecha2.isAfter(fecha)) {
+				System.out.println("La fecha introducida es mayor a la fecha secreta");
+			}
+			else if(fecha2.isBefore(fecha)) {
+				System.out.println("La fecha introducida es menor a la fecha introducida");
+			}
 		}
 		catch (DateTimeParseException e) {
+			System.out.println("Error la fecha no es válida vuelve a intentarlo");
 			valido = false;
 		}
 	} while (!valido || !fecha.isEqual(fecha2));
+	System.out.println("Has adivinado la fecha secreta felicidades");
 	}
 }
