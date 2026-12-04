@@ -26,7 +26,6 @@ public class Ejemplo4 {
 		sc.nextLine(); //Limpio buffer
 		System.out.println("Anota día de la semana para saber su temperatura:");
 		dia = sc.nextLine();
-		/*
 		for (int i = 0; i < dias.length; i++) {
 			if (dias[i].equalsIgnoreCase(dia)) {
 				System.out.println("La temperatura del " + dia + " fue de " + temperaturas[i] + " grados");
@@ -36,14 +35,11 @@ public class Ejemplo4 {
 		}
 		if (!encontrado)
 			System.out.println("Día no encontrado");
-		*/
-		/*
 		int pos=buscarDia(dias,dia);
 		if (pos==-1)
 			System.out.println("Dia no encontrado");
 		else
 			System.out.println("La temperatura del " + dia + " fue de " + temperaturas[pos] + " grados");
-			*/
 		
 		try {
 			int pos=buscarDia2(dias,dia);

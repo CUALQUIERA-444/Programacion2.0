@@ -29,7 +29,8 @@ public class Ejemplo3 {
 		System.out.println("Cadenas leidas:");
 
 		for(int i=0;i<cont;i++) {
-			System.out.println(cadenas[i]);
+			System.out.println(cadenas[i].charAt(0));
+			//NullPointerException Esta intentado hacer operaciones con valores nulos
 		}
 	}
 
