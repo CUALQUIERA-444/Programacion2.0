@@ -29,7 +29,7 @@ finalizar cuántos números se han leído de cada uno. Usad un array de frecuenc
 	} while (n != -1);
 	//Mostrar array
 	for (int i = 0; i<numeros.length;i++) {
-		System.out.println("Veces del numero "+i+" = "+numeros[i]);
+		System.out.println("Veces que se repite el numero "+i+" = "+numeros[i]);
 	}
 	}
 }
