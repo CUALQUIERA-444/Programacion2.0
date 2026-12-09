@@ -14,9 +14,14 @@ public class Ejercicio12_3 {
 	int contador = 0;
 	int numeros[];
 	Scanner sc = new Scanner(System.in);
+	do {
 	System.out.println("Cuantos números vas a leer?");
 	cantidad = sc.nextInt();
-	numeros = new int[cantidad];
+		if(cantidad <= 0) {
+			System.out.println("La cantidad tiene que ser positiva");
+		}
+	} while (cantidad <=0);
+	numeros = new int[cantidad]; //NegativeArraySizeException en caso de no controlarse ni con un try catch ni con un if 
 	//Rellenar Array
 	for (int i = 0; i<numeros.length;i++) {
 		System.out.println("Introduce el numero "+(i+1));

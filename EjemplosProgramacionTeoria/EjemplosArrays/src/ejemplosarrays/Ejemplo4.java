@@ -42,8 +42,8 @@ public class Ejemplo4 {
 			System.out.println("La temperatura del " + dia + " fue de " + temperaturas[pos] + " grados");
 		
 		try {
-			int pos=buscarDia2(dias,dia);
-			System.out.println("La temperatura del " + dia + " fue de " + temperaturas[pos] + " grados");
+			int pos1=buscarDia2(dias,dia);
+			System.out.println("La temperatura del " + dia + " fue de " + temperaturas[pos1] + " grados");
 		} catch (NoExisteDiaException e) {
 			// TODO Auto-generated catch block
 			System.out.println(e.getMessage());
