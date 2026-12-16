@@ -35,10 +35,8 @@ public class Ejercicio12_8 {
 	}
 	int base = frecuencias[0]-1;
 	for(int k = 0; k<nueva_longitud;k++) {
-		System.out.println("Veces que se repite el "+numeros[base]+" es de "+frecuencias[k]+" veces");
-		base += frecuencias[k];	
+		
 	}
-	//Recorrer segundo array
 	
 	/*
 	 * Ejemplo introducir 10 numeros en un unico array y llevar las cuentas
