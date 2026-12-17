@@ -37,7 +37,6 @@ public class Ejercicio12_8 {
 	for(int k = 0; k<nueva_longitud;k++) {
 		
 	}
-	
 	/*
 	 * Ejemplo introducir 10 numeros en un unico array y llevar las cuentas
 	 * 1,1,1,2,3,4,5,6,7,8
